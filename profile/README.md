@@ -10,5 +10,7 @@
 - [Integration guide](https://skinsmoney.gg/en/integration): from account setup to the first deposit or purchase.
 - [API reference](https://doc.skinsmoney.gg) and the [OpenAPI 3 spec](https://doc.skinsmoney.gg/openapi/openapi.yaml).
 - [PHP SDK](https://github.com/SkinsMoney/SkinsMoney-API-php): `composer require skinsmoney/skinsmoney`.
+- [TypeScript SDK](https://github.com/SkinsMoney/SkinsMoney-API-typescript): `npm install skinsmoney-typescript`.
+- [Full API reference as one Markdown file](https://skinsmoney.gg/llms-full.txt), handy for AI coding assistants.
 
 Access needs a partner account: [register here](https://skinsmoney.gg/en/partner/auth/register).
